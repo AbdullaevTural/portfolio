@@ -11,6 +11,9 @@
     },
     "hyperframes": {
       "enabled": true
+    },
+    "app-builder": {
+      "enabled": true
     }
   }
 }

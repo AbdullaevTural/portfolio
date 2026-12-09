@@ -14,7 +14,17 @@
     "langRu": "RU",
     "langAz": "AZ",
     "langLabel": "Saytın dili",
-    "scrollTop": "Yuxarı"
+    "scrollTop": "Yuxarı",
+    "menu": "Menyu",
+    "close": "Bağla",
+    "available": "Layihələrə açığam",
+    "preview": {
+      "work": "Seçilmiş layihələr — ideyadan interfeysə və istehsala qədər.",
+      "ai": "Real iş proseslərinə inteqrasiya olunmuş AI alətləri və agentlər.",
+      "experience": "Keçdiyim şirkətlər, rollar və tapşırıqlar.",
+      "skills": "Hər gün işlədiyim stek və alətlər.",
+      "contact": "Layihə, vakansiya və ya ideyanı müzakirə edək — tez cavab verirəm."
+    }
   },
 
   "splash": {
