@@ -36,7 +36,7 @@ export function useSiteSeo(input: SeoInput = {}) {
   const canonical = computed(() => absolute(localizedPath.value))
   const ruUrl = computed(() => absolute(switchLocalePath('ru') || '/'))
   const azUrl = computed(() => absolute(switchLocalePath('az') || '/az'))
-  const ogImage = computed(() => absolute('/avatar.png'))
+  const ogImage = computed(() => absolute('/og-image.jpg'))
 
   const title = computed(
     () =>
@@ -58,6 +58,10 @@ export function useSiteSeo(input: SeoInput = {}) {
     ogLocaleAlternate: () => (appLocale.value === 'az' ? ['ru_RU'] : ['az_AZ']),
     ogSiteName: () => site.value.name,
     ogImage: () => ogImage.value,
+    ogImageWidth: 1200,
+    ogImageHeight: 630,
+    ogImageType: 'image/jpeg',
+    ogImageAlt: () => site.value.fullName,
     twitterCard: 'summary_large_image',
     twitterTitle: () => title.value,
     twitterDescription: () => description.value,
