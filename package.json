@@ -1,33 +1,27 @@
 {
-  "name": "esportfolio",
-  "version": "0.1.0",
+  "name": "tural-portfolio",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.1.0",
-    "@next/font": "^13.4.4",
-    "framer-motion": "^10.12.16",
-    "next": "^14.1.0",
-    "react": "^18.2.0",
-    "react-countup": "^6.4.2",
-    "react-dom": "^18.2.0",
-    "react-icons": "^5.7.0",
-    "react-tsparticles": "^2.9.3",
-    "swiper": "^11.0.6",
-    "tailwind-scrollbar": "^3.0.4",
-    "tsparticles": "^2.9.3"
+    "@nuxtjs/i18n": "^10.8.0",
+    "@tresjs/nuxt": "^5.10.0",
+    "lenis": "^1.3.30",
+    "nuxt": "^3.21.11",
+    "three": "^0.187.0",
+    "vue": "^3.5.13"
   },
   "devDependencies": {
-    "@xpd/tailwind-3dtransforms": "^1.0.3",
-    "autoprefixer": "^10.4.14",
-    "eslint": "8.41.0",
-    "eslint-config-next": "13.4.3",
-    "postcss": "^8.4.23",
-    "tailwindcss": "^3.4.1"
+    "@nuxt/fonts": "^0.11.1",
+    "@nuxtjs/tailwindcss": "^6.13.2",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.8.2"
   }
 }

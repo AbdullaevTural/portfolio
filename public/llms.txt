@@ -1,0 +1,67 @@
+# Турал Абдуллаев / Tural Abdullayev — Portfolio
+
+> Frontend developer with commercial experience building and maintaining web projects. Core stack: Vue 3, Nuxt, JavaScript, TypeScript; also Bitrix, WordPress, REST API, SEO, and llms.txt. AI-assisted development (Kiro, ChatGPT, GitHub Copilot). Saint Petersburg · RealWeb / Racurs.
+
+Personal portfolio and CV. Locales: Russian (default, `/`) and Azerbaijani (`/az`). Prefer the matching locale path; do not invent project screenshots — typographic placeholders are not product captures.
+
+### Positioning
+
+- Roles of interest: AI Developer, AI-assisted Frontend Developer, Frontend Developer / Frontend with AI
+- Commercial experience: RealWeb / Racurs (Vue/Nuxt, Bitrix, WordPress, SEO, automation)
+- Own products/launches: Adenura (AI/SaaS), ArnoDrive, OlgaArno
+
+### Contacts / HR
+
+- Full name: Абдуллаев Турал Фирдовси Оглы / Abdullayev Tural Firdovsi oğlu
+- Role: Frontend / AI Developer
+- Email: tural.abdullaev@mail.ru
+- Phone: +7 (909) 591-00-91 (preferred) · Telegram: https://t.me/Abd2ral
+- Location: Saint Petersburg (m. Mejdunarodnaya)
+- Employment: full-time · remote / on-site / hybrid
+- Salary expectation: 100 000 RUB net
+- Relocation: Azerbaijan, Moscow · no business trips
+- Citizenship: Russia · work authorization: Azerbaijan, Russia
+- Languages: Russian native, Azerbaijani B1, English A2
+- GitHub: https://github.com/abdullaevtural
+- Resume PDF: /resume.pdf
+
+## Pages
+
+- [Home RU](/): Hero, featured work, AI process, brands, experience, skills, contact
+- [Home AZ](/az): Same sections in Azerbaijani
+- [Privacy RU](/privacy-policy): Contact-form personal data policy
+- [Privacy AZ](/az/privacy-policy): Same policy in Azerbaijani
+
+## Featured projects
+
+- [Adenura](/work/adenura) · [AZ](/az/work/adenura): AI/SaaS for service businesses — NestJS, TypeScript, PostgreSQL, LLM orchestration (public demo not published yet)
+- [ArnoDrive](/work/arnodrive) · [AZ](/az/work/arnodrive): Yandex.Taxi fleet site — https://arnodrive.ru/
+- [OlgaArno](/work/olgaarno) · [AZ](/az/work/olgaarno): Candidate campaign site — https://olgaarno.ru/
+- [Vitremont.ru](/work/vitremont) · [AZ](/az/work/vitremont): Commercial site maintenance — https://vitremont.ru
+
+## Other projects
+
+- [Versel Interno](/work/interno): https://project-vue-interno.vercel.app/
+- [Meteo](/work/meteo): https://meteo-delta.vercel.app/
+- [Auth](/work/auth): https://user-auth-lyart.vercel.app/
+- [Project Roll](/work/project-roll): https://abdullaevtural.github.io/project_roll/
+- [To Do List](/work/todo): https://todo-list-zgy8.vercel.app/
+- [Portfolio Next.js](/work/portfolio): previous portfolio — https://portfolio-eight-ecru-17.vercel.app/
+
+## External live sites
+
+- [ArnoDrive](https://arnodrive.ru/)
+- [Olga Arno](https://olgaarno.ru/)
+- [Vitremont](https://vitremont.ru)
+- [Syngenta](https://www.syngenta.ru/)
+- [Marc O'Polo](https://marc-o-polo.ru)
+
+## SEO / markets
+
+- RU: `lang=ru`, `og:locale=ru_RU` — primary for Russia (Yandex + Google)
+- AZ: `lang=az`, `og:locale=az_AZ` under `/az` — Azerbaijan / Azerbaijani audience (Google; Yandex optional)
+- Reciprocal hreflang: `ru`, `az`, `x-default` (RU). Sitemap: `/sitemap.xml`. Robots: `/robots.txt`.
+
+## Spec
+
+- [llms.txt proposal](https://llmstxt.org/)

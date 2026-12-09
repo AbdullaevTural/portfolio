@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7" fill="#08080A" stroke="#1A1A1E" stroke-width="0.75"/>
+  <defs>
+    <linearGradient id="g" x1="6" y1="3" x2="26" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2C48D"/>
+      <stop offset="45%" stop-color="#C9A86A"/>
+      <stop offset="100%" stop-color="#8A7348"/>
+    </linearGradient>
+    <linearGradient id="d" x1="16" y1="2" x2="16" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D4B67A"/>
+      <stop offset="55%" stop-color="#A88B52"/>
+      <stop offset="100%" stop-color="#6E5A38"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 2.5L26.5 10.2L16 15.2L5.5 10.2L16 2.5Z" fill="url(#g)" opacity="0.92"/>
+  <path d="M5.5 10.2L16 15.2L16 29.5L5.5 18.4V10.2Z" fill="url(#d)" opacity="0.95"/>
+  <path d="M26.5 10.2L26.5 18.4L16 29.5L16 15.2L26.5 10.2Z" fill="url(#g)" opacity="0.78"/>
+  <path d="M16 2.5L26.5 10.2V18.4L16 29.5L5.5 18.4V10.2L16 2.5Z" stroke="#E2C48D" stroke-opacity="0.32" stroke-width="0.6" stroke-linejoin="round"/>
+  <path d="M5.5 10.2H26.5M16 2.5V29.5M5.5 10.2L16 15.2L26.5 10.2M5.5 18.4L16 15.2L26.5 18.4" stroke="#08080A" stroke-opacity="0.45" stroke-width="0.55" stroke-linejoin="round"/>
+  <path d="M5.5 10.2H26.5M16 2.5V29.5M5.5 10.2L16 15.2L26.5 10.2" stroke="#E2C48D" stroke-opacity="0.24" stroke-width="0.4" stroke-linejoin="round"/>
+</svg>

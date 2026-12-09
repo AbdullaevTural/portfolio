@@ -1,0 +1,346 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #08080a;
+  --bg-raised: #111114;
+  --bg-glass: rgba(17, 17, 20, 0.58);
+  --fg: #f4f2ed;
+  --fg-muted: #a39e93;
+  --fg-soft: #6e6a63;
+  --accent: #c9a86a;
+  --accent-hover: #e2c48d;
+  --accent-deep: #a88b52;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-accent: rgba(201, 168, 106, 0.28);
+  --selection: rgba(201, 168, 106, 0.3);
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --scrollbar-size: 8px;
+  --scrollbar-track: #08080a;
+  --scrollbar-thumb: #6e6a63;
+  --scrollbar-thumb-hover: #c9a86a;
+  --scrollbar-thumb-active: #a88b52;
+}
+
+/* Global scrollbar — outside @layer so it wins over Tailwind preflight on all pages */
+html,
+body,
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  width: var(--scrollbar-size);
+  height: var(--scrollbar-size);
+}
+
+html::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track,
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+  border-left: 1px solid var(--line);
+}
+
+html::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb,
+*::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border: 2px solid var(--scrollbar-track);
+  border-radius: 0;
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover,
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+  border: 2px solid var(--scrollbar-track);
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-thumb:active,
+body::-webkit-scrollbar-thumb:active,
+*::-webkit-scrollbar-thumb:active {
+  background: var(--scrollbar-thumb-active);
+  border: 2px solid var(--scrollbar-track);
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-corner,
+body::-webkit-scrollbar-corner,
+*::-webkit-scrollbar-corner {
+  background: var(--bg);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    scroll-snap-type: y proximity;
+  }
+
+  /* Lenis owns smoothing; native smooth/snap would fight its per-frame scroll */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-ink text-parchment font-sans antialiased;
+    font-weight: 400;
+    background-image:
+      radial-gradient(ellipse 90% 60% at 100% -10%, rgba(201, 168, 106, 0.07), transparent 48%),
+      radial-gradient(ellipse 50% 40% at 0% 100%, rgba(17, 17, 20, 0.95), transparent 55%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: var(--selection);
+    color: var(--fg);
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  a {
+    transition:
+      color 400ms var(--ease-editorial),
+      border-color 400ms var(--ease-editorial),
+      background-color 400ms var(--ease-editorial),
+      opacity 400ms var(--ease-editorial);
+  }
+
+  #hero,
+  #work,
+  #ai,
+  #experience,
+  #skills,
+  #contact {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+@layer components {
+  /* Tres canvas must never steal clicks from HTML UI */
+  .site-scene-canvas,
+  .site-scene-canvas canvas {
+    pointer-events: none !important;
+  }
+
+  .section-shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  /* Soft proximity snap — gentle settle between sections, not hard paging */
+  .section-snap {
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
+  }
+
+  .section-title {
+    @apply font-display text-4xl font-medium tracking-[-0.02em] text-parchment sm:text-5xl;
+    line-height: 1.05;
+  }
+
+  .section-lead {
+    @apply mt-5 max-w-measure text-base font-light leading-relaxed text-parchment-muted sm:text-lg;
+  }
+
+  .section-rule {
+    @apply h-px w-full border-0 bg-white/[0.08];
+  }
+
+  .label-caps {
+    @apply font-mono text-xs uppercase tracking-[0.22em] text-parchment-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-[2px] border px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-copper;
+    border-color: rgba(201, 168, 106, 0.65);
+    background: transparent;
+    transition:
+      color 400ms var(--ease-editorial),
+      background-color 400ms var(--ease-editorial),
+      border-color 400ms var(--ease-editorial),
+      box-shadow 400ms var(--ease-editorial);
+  }
+
+  .btn-primary:hover {
+    @apply text-ink;
+    background-color: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 0 28px rgba(201, 168, 106, 0.18);
+  }
+
+  .btn-primary:disabled {
+    @apply cursor-not-allowed opacity-50;
+    box-shadow: none;
+  }
+
+  .btn-primary:focus-visible {
+    outline: 1px solid var(--accent-hover);
+    outline-offset: 3px;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-[2px] border border-white/[0.08] px-6 py-3 text-xs font-medium uppercase tracking-[0.2em] text-parchment;
+    background: transparent;
+    transition:
+      color 400ms var(--ease-editorial),
+      background-color 400ms var(--ease-editorial),
+      border-color 400ms var(--ease-editorial);
+  }
+
+  .btn-ghost:hover {
+    @apply text-copper;
+    border-color: rgba(201, 168, 106, 0.35);
+  }
+
+  .surface-glass {
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--line);
+  }
+
+  .surface-panel {
+    @apply border border-white/[0.08] bg-white/[0.02];
+    transition:
+      border-color 400ms var(--ease-editorial),
+      background-color 400ms var(--ease-editorial);
+  }
+
+  .surface-panel:hover {
+    border-color: rgba(201, 168, 106, 0.35);
+  }
+
+  .tag-chip {
+    @apply inline-flex items-center rounded-[2px] border border-white/10 bg-white/[0.02] px-3 py-1.5 text-xs text-parchment-muted;
+  }
+
+  .nav-link {
+    @apply relative font-mono text-xs uppercase tracking-[0.22em] text-parchment-muted;
+    transition: color 400ms var(--ease-editorial);
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -0.35rem;
+    width: 100%;
+    height: 1px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 400ms var(--ease-editorial);
+  }
+
+  .nav-link:hover {
+    @apply text-copper;
+  }
+
+  .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+
+  /* Section shell fades in as a whole (subtle) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 900ms var(--ease-editorial),
+      transform 900ms var(--ease-editorial);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /*
+   * Staggered editorial items — titles, leads, cards, rows.
+   * Inspired by premium portfolio scroll: rise + soft blur + clip unveil.
+   */
+  .reveal-item {
+    --reveal-delay: 0ms;
+    opacity: 0;
+    transform: translateY(36px);
+    filter: blur(8px);
+    clip-path: inset(12% 0 0 0);
+    transition:
+      opacity 900ms var(--ease-editorial) var(--reveal-delay),
+      transform 900ms var(--ease-editorial) var(--reveal-delay),
+      filter 900ms var(--ease-editorial) var(--reveal-delay),
+      clip-path 1000ms var(--ease-editorial) var(--reveal-delay);
+    will-change: opacity, transform, filter, clip-path;
+  }
+
+  .reveal.is-visible .reveal-item.is-visible,
+  .reveal-item.is-visible {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    clip-path: inset(0 0 0 0);
+  }
+
+  .reveal-item--media {
+    transform: translateY(28px) scale(0.985);
+    clip-path: inset(0 0 0 8%);
+  }
+
+  .reveal.is-visible .reveal-item--media.is-visible,
+  .reveal-item--media.is-visible {
+    transform: none;
+    clip-path: inset(0 0 0 0);
+  }
+
+  .reveal-item--rule {
+    transform: scaleX(0.2);
+    transform-origin: left center;
+    filter: none;
+    clip-path: none;
+    opacity: 0;
+  }
+
+  .reveal.is-visible .reveal-item--rule.is-visible,
+  .reveal-item--rule.is-visible {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .reveal-item,
+    .reveal-item--media,
+    .reveal-item--rule {
+      opacity: 1 !important;
+      transform: none !important;
+      filter: none !important;
+      clip-path: none !important;
+      transition: none !important;
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "nav": {
+    "work": "İşlər",
+    "ai": "AI",
+    "experience": "Təcrübə",
+    "skills": "Bacarıqlar",
+    "contact": "Əlaqə",
+    "resume": "CV",
+    "resumeDownload": "CV yüklə",
+    "main": "Əsas naviqasiya",
+    "mobile": "Mobil naviqasiya",
+    "openMenu": "Menyunu aç",
+    "closeMenu": "Menyunu bağla",
+    "langRu": "RU",
+    "langAz": "AZ",
+    "langLabel": "Saytın dili",
+    "scrollTop": "Yuxarı"
+  },
+
+  "splash": {
+    "loading": "Portfolio yüklənir"
+  },
+  "hero": {
+    "ctaWork": "Layihələrə bax",
+    "ctaContact": "Mənə yaz"
+  },
+  "work": {
+    "title": "Seçilmiş işlər",
+    "lead": "Tədris demoları yox — real buraxılış və dəstək: Adenura, kommersiya saytları və production müşayiəti.",
+    "caseStudy": "Ətraflı",
+    "liveDemo": "Saytı aç",
+    "back": "← Bütün işlər",
+    "problem": "Tapşırıq",
+    "decisions": "Necə həll etdim",
+    "outcome": "Nəticə",
+    "demoAvailable": "Sayt onlayndır",
+    "demoUnavailable": "İctimai demo hələ yoxdur",
+    "neighbors": "Portfolioda yanında"
+  },
+  "ai": {
+    "title": "AI ilə necə işləyirəm",
+    "lead": "AI mənim üçün mühəndisi əvəz etmir — tempi artırır. Tapşırığı özüm qoyuram, nəticəni özüm yoxlayıram: tələblərdən review və əl yoxlamasına qədər."
+  },
+  "brands": {
+    "title": "Kommersiya dəstəyi",
+    "lead": "Dəstək və təkmilləşdirmədə rastlaşdığım brend və məhsullar — korporativ saytlardan promo-ya qədər."
+  },
+  "experience": {
+    "title": "Təcrübə",
+    "lead": "İndi RealWeb / Racurs-da kommersiya frontend. Bundan əvvəl CMS, dəstək, öz buraxılışlarım və canlı saytlarla uzun yol.",
+    "education": "Təhsil",
+    "certificates": "Sertifikatlar"
+  },
+  "skills": {
+    "title": "Bacarıqlar",
+    "lead": "İşdə həqiqətən istifadə etdiklərim: Vue 3, Nuxt, TypeScript, CMS, SEO və Yandex ekosistemi, hosting buraxılışı, vizual və AI — artıq söz olmadan."
+  },
+  "hr": {
+    "role": "Vəzifə",
+    "employment": "Məşğulluq",
+    "format": "Format",
+    "salary": "Əməkhaqqı",
+    "relocation": "Relokasiya",
+    "trips": "Ezamiyyət",
+    "location": "Şəhər",
+    "citizenship": "Vətəndaşlıq",
+    "workAuth": "İş icazəsi",
+    "experience": "Təcrübə",
+    "languages": "Dillər",
+    "preferredContact": "Əlaqə",
+    "email": "Email",
+    "phone": "Telefon"
+  },
+  "contact": {
+    "title": "Gəlin danışaq",
+    "lead": "Vakansiya, tapşırıq və ya əməkdaşlıq ideyanız varsa — yazın. Telegram, telefon və ya forma ilə cavab verirəm.",
+    "resumeCta": "CV yüklə (PDF)",
+    "name": "Ad",
+    "email": "Email",
+    "message": "Mesaj",
+    "namePlaceholder": "Sizə necə müraciət edək",
+    "emailPlaceholder": "you{'@'}example.com",
+    "messagePlaceholder": "Tapşırıq və ya sual haqqında qısa",
+    "consent": "Şəxsi məlumatların emalına razıyam.",
+    "privacy": "Məxfilik siyasəti",
+    "consentError": "Məlumatların emalı üçün razılıq lazımdır",
+    "errName": "Adı daxil edin",
+    "errNameLength": "Ad çox uzundur",
+    "errEmail": "Email daxil edin",
+    "errEmailInvalid": "Düzgün email daxil edin",
+    "errMessage": "Mesaj daxil edin",
+    "errMessageLength": "Mesaj çox uzundur",
+    "sending": "Göndərilir…",
+    "submit": "Göndər",
+    "successTitle": "Hazırdır, mesaj getdi",
+    "successText": "Tezliklə cavab verəcəyəm — adətən Telegram daha sürətlidir.",
+    "failTitle": "Göndərmək alınmadı",
+    "failText": "Bir az sonra yenidən cəhd edin və ya Telegram-da yazın.",
+    "errorTitle": "Göndərmə xətası",
+    "errorText": "Telegram və ya WhatsApp-da yazın — belə daha etibarlıdır.",
+    "sendingStatus": "Göndərirəm…"
+  },
+  "privacy": {
+    "title": "Məxfilik siyasəti",
+    "back": "← Əlaqəyə qayıt",
+    "p1": "Saytdakı forma yalnız sorğunuza cavab vermək üçün ad, email və mesaj mətnini toplayır.",
+    "p2": "Məlumatlar sayt serverində emal olunur və EmailJS ilə çatdırılır. Onları reklam üçün istifadə etmirəm və sizinlə əlaqədən kənar üçüncü şəxslərə vermirəm.",
+    "p3": "Formanı göndərməklə əlaqə üçün bu məlumatların emalına razılıq verirsiniz.",
+    "p4": "Razılığınızla Yandex.Metrica və/və ya Google Analytics qoşula bilər. Razılıq olmadan analitika işə düşmür. Sessiya yazılması (Webvisor) söndürülüb.",
+    "p5": "Saytın işi üçün lazım olan məlumatlar — məsələn, dil seçimi — cookie və ya localStorage-də saxlanıla bilər. Analitikaya razılığı brauzerdə sayt məlumatlarını silməklə geri götürə bilərsiniz."
+  },
+  "cookies": {
+    "title": "Cookie",
+    "text": "Zəruri cookie dil seçimini yadda saxlayır. Analitikanı (Yandex.Metrica / Google Analytics) yalnız razılıqdan sonra açıram.",
+    "privacy": "Siyasətdə ətraflı",
+    "accept": "Qəbul et",
+    "reject": "Yalnız zəruri"
+  },
+  "footer": {
+    "rights": "© {year} {psevdo}."
+  },
+  "seo": {
+    "homeTitle": "{name} — {role}",
+    "privacyTitle": "Məxfilik siyasəti — {name}",
+    "privacyDescription": "Tural Abdullayevin saytında şəxsi məlumatlar, cookie və analitika necə işləyir.",
+    "workTitle": "{project} — {name}"
+  }
+}

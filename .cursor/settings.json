@@ -1,0 +1,16 @@
+{
+  "plugins": {
+    "gsap-skills": {
+      "enabled": true
+    },
+    "impeccable": {
+      "enabled": true
+    },
+    "graphify": {
+      "enabled": true
+    },
+    "hyperframes": {
+      "enabled": true
+    }
+  }
+}
