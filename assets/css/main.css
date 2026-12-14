@@ -344,3 +344,11 @@ body::-webkit-scrollbar-corner,
     }
   }
 }
+
+.font-mono,
+code,
+kbd,
+samp,
+pre {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}

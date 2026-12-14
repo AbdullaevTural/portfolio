@@ -13,7 +13,10 @@ import {
 
 export function useAppLocale() {
   const { locale } = useI18n()
-  return computed<AppLocale>(() => (locale.value === 'az' ? 'az' : 'ru'))
+  return computed<AppLocale>(() => {
+    if (locale.value === 'az' || locale.value === 'en') return locale.value
+    return 'ru'
+  })
 }
 
 export function useContent() {

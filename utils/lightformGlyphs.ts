@@ -16,7 +16,7 @@ export const GLYPH_CHARS = '01{}[]()<>/;=+*:.&|!?#$_%^~23456789ABCDEFxnfctrsolea
 export const GLYPH_GRID = 8
 
 const ATLAS_CELL = 64
-const ATLAS_FONT = '600 50px "JetBrains Mono", ui-monospace, monospace'
+const ATLAS_FONT = '500 50px "IBM Plex Mono", ui-monospace, monospace'
 
 /** Short code fragments carried along the path as words. Characters must exist in GLYPH_CHARS. */
 const CODE_FRAGMENTS = [

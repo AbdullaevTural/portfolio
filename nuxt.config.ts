@@ -1,5 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import { DEFAULT_SITE_URL, normalizeSiteUrl, SITE_LOCALES } from './utils/siteConstants'
+
 const isProd = process.env.NODE_ENV === 'production'
+const siteUrl = normalizeSiteUrl(process.env.NUXT_PUBLIC_SITE_URL) || DEFAULT_SITE_URL
 
 const securityHeaders = {
   'content-security-policy': [
@@ -14,6 +17,7 @@ const securityHeaders = {
     "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://mc.yandex.ru https://www.googletagmanager.com",
     "connect-src 'self' https://api.emailjs.com https://mc.yandex.ru https://www.google-analytics.com https://www.googletagmanager.com https://fonts.googleapis.com https://fonts.gstatic.com",
     "worker-src 'self' blob:",
+    'upgrade-insecure-requests',
   ].join('; '),
   'strict-transport-security': 'max-age=31536000; includeSubDomains',
   'x-frame-options': 'DENY',
@@ -28,12 +32,16 @@ export default defineNuxtConfig({
   devtools: { enabled: false },
   modules: ['@nuxtjs/tailwindcss', '@nuxt/fonts', '@nuxtjs/i18n', '@tresjs/nuxt'],
   css: ['~/assets/css/main.css'],
+  nitro: {
+    // Hide framework fingerprint (was: X-Powered-By: Nuxt)
+    poweredByHeader: false,
+  },
   runtimeConfig: {
     emailjsServiceId: process.env.NUXT_EMAILJS_SERVICE_ID || '',
     emailjsTemplateId: process.env.NUXT_EMAILJS_TEMPLATE_ID || '',
     emailjsPublicKey: process.env.NUXT_EMAILJS_PUBLIC_KEY || '',
     public: {
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || '',
+      siteUrl,
       yandexVerification: process.env.NUXT_PUBLIC_YANDEX_VERIFICATION || '',
       googleSiteVerification: process.env.NUXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
       yandexMetrikaId: process.env.NUXT_PUBLIC_YANDEX_METRIKA_ID || '',
@@ -46,10 +54,12 @@ export default defineNuxtConfig({
     },
   },
   i18n: {
-    locales: [
-      { code: 'ru', language: 'ru-RU', name: 'Русский', file: 'ru.json' },
-      { code: 'az', language: 'az-AZ', name: 'Azərbaycanca', file: 'az.json' },
-    ],
+    locales: SITE_LOCALES.map(({ code, language, name, file }) => ({
+      code,
+      language,
+      name,
+      file,
+    })),
     defaultLocale: 'ru',
     lazy: true,
     langDir: 'locales',
@@ -62,7 +72,7 @@ export default defineNuxtConfig({
       cookieKey: 'portfolio_lang',
       cookieSecure: isProd,
     },
-    baseUrl: process.env.NUXT_PUBLIC_SITE_URL || undefined,
+    baseUrl: siteUrl,
   },
   tailwindcss: {
     cssPath: '~/assets/css/main.css',
@@ -72,7 +82,7 @@ export default defineNuxtConfig({
     families: [
       { name: 'Cormorant Garamond', provider: 'google', weights: [400, 500, 600] },
       { name: 'Plus Jakarta Sans', provider: 'google', weights: [300, 400, 500] },
-      { name: 'JetBrains Mono', provider: 'google', weights: [400, 500] },
+      { name: 'IBM Plex Mono', provider: 'google', weights: [400, 500] },
     ],
   },
   app: {

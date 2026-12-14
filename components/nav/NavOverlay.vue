@@ -8,6 +8,8 @@ export interface NavItem {
 </script>
 
 <script setup lang="ts">
+import { SITE_LOCALES } from '~/utils/siteConstants'
+
 const props = defineProps<{
   open: boolean
   items: readonly NavItem[]
@@ -252,15 +254,15 @@ onBeforeUnmount(() => {
             </a>
             <div class="flex items-center gap-1" role="group" :aria-label="t('nav.langLabel')">
               <NuxtLink
-                v-for="code in (['ru', 'az'] as const)"
-                :key="code"
-                :to="switchLocalePath(code)"
+                v-for="item in SITE_LOCALES"
+                :key="item.code"
+                :to="switchLocalePath(item.code)"
                 class="overlay__lang"
-                :class="{ 'is-current': locale === code }"
-                :aria-current="locale === code ? 'true' : undefined"
+                :class="{ 'is-current': locale === item.code }"
+                :aria-current="locale === item.code ? 'true' : undefined"
                 @click="emit('close')"
               >
-                {{ code === 'ru' ? t('nav.langRu') : t('nav.langAz') }}
+                {{ t(item.labelKey) }}
               </NuxtLink>
             </div>
           </div>
@@ -312,7 +314,7 @@ onBeforeUnmount(() => {
 }
 
 .overlay__meta {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -395,7 +397,7 @@ onBeforeUnmount(() => {
 .overlay__index {
   align-self: start;
   padding-top: 0.9em;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.75rem;
   letter-spacing: 0.18em;
   color: #6e6a63;
@@ -498,7 +500,7 @@ onBeforeUnmount(() => {
 .preview__mono {
   fill: #6e6a63;
   stroke: none;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 9px;
   letter-spacing: 0.2em;
 }
@@ -586,7 +588,7 @@ onBeforeUnmount(() => {
 }
 
 .overlay__foot-link {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -602,7 +604,7 @@ onBeforeUnmount(() => {
 .overlay__lang {
   padding: 0.375rem 0.625rem;
   border-radius: 999px;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.18em;
   color: #8a8780;

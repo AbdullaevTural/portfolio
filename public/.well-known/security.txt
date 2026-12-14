@@ -1,0 +1,6 @@
+Contact: mailto:tural.abdullaev@mail.ru
+Contact: https://t.me/Abd2ral
+Expires: 2027-12-12T00:00:00.000Z
+Preferred-Languages: ru, en, az
+Canonical: https://www.2ral.online/.well-known/security.txt
+Policy: https://www.2ral.online/privacy-policy

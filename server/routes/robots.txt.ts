@@ -1,7 +1,7 @@
+import { resolveSiteUrl } from '../utils/siteUrl'
+
 export default defineEventHandler((event) => {
-  const config = useRuntimeConfig()
-  const siteUrl = String(config.public.siteUrl || '').replace(/\/$/, '')
-  const sitemapLine = siteUrl ? `Sitemap: ${siteUrl}/sitemap.xml` : 'Sitemap: /sitemap.xml'
+  const siteUrl = resolveSiteUrl(event)
 
   const body = `User-agent: *
 Allow: /
@@ -12,7 +12,7 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-${sitemapLine}
+Sitemap: ${siteUrl}/sitemap.xml
 `
 
   setHeader(event, 'Content-Type', 'text/plain; charset=utf-8')

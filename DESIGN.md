@@ -13,7 +13,7 @@
 ## Typography
 - Display: **Cormorant Garamond** — editorial headings, tracking `-0.02em`, line-height `0.95`–`1.1`
 - Body / UI: **Plus Jakarta Sans** — light/regular/medium, leading-relaxed
-- Labels / nav / metadata: **JetBrains Mono**, uppercase, tracking `0.2em`–`0.25em`
+- Labels / nav / metadata: **IBM Plex Mono**, uppercase, tracking `0.2em`–`0.25em`
 
 ## Layout
 - One-composition hero: left typography column (~52% desktop) over fixed WebGL with directional dark scrim

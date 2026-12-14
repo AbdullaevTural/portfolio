@@ -1,0 +1,140 @@
+{
+  "nav": {
+    "work": "Work",
+    "ai": "AI",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "resume": "Resume",
+    "resumeDownload": "Download resume",
+    "main": "Main navigation",
+    "mobile": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "langRu": "RU",
+    "langAz": "AZ",
+    "langEn": "EN",
+    "langLabel": "Site language",
+    "scrollTop": "Back to top",
+    "menu": "Menu",
+    "close": "Close",
+    "available": "Open to projects",
+    "preview": {
+      "work": "Selected projects — from the idea and the interface through to production.",
+      "ai": "AI tools and agents built into real workflows.",
+      "experience": "Companies, roles, and the work I actually did.",
+      "skills": "The stack and tools I use every day.",
+      "contact": "A project, a role, or an idea — I reply quickly."
+    }
+  },
+
+  "splash": {
+    "loading": "Loading portfolio"
+  },
+  "hero": {
+    "ctaWork": "View projects",
+    "ctaContact": "Write to me"
+  },
+  "work": {
+    "title": "Selected work",
+    "lead": "Not course demos — work I actually shipped and kept running: Adenura, commercial sites, and production support.",
+    "caseStudy": "Read more",
+    "liveDemo": "Open site",
+    "back": "← All work",
+    "problem": "The task",
+    "decisions": "How I solved it",
+    "outcome": "The result",
+    "demoAvailable": "The site is live",
+    "demoUnavailable": "No public demo yet",
+    "neighbors": "Nearby in the portfolio"
+  },
+  "ai": {
+    "title": "How I work with AI",
+    "lead": "For me, AI does not replace the engineer — it speeds the work up. I set the task and I check the result: from requirements and architecture through review and a manual pass."
+  },
+  "brands": {
+    "title": "Commercial support",
+    "lead": "Brands and products I worked on in support and follow-up — from corporate sites to promo."
+  },
+  "experience": {
+    "title": "Experience",
+    "lead": "Right now — commercial frontend at RealWeb / Racurs. Before that — CMS, support, my own launches, and a long stretch next to live sites.",
+    "education": "Education",
+    "certificates": "Certificates"
+  },
+  "skills": {
+    "title": "Skills",
+    "lead": "What I actually use: Vue 3, Nuxt, TypeScript, CMS, SEO and the Yandex stack, hosting launches, visual work, and AI in the day-to-day — without the noise."
+  },
+  "hr": {
+    "role": "Role",
+    "employment": "Employment",
+    "format": "Format",
+    "salary": "Salary",
+    "relocation": "Relocation",
+    "trips": "Business trips",
+    "location": "City",
+    "citizenship": "Citizenship",
+    "workAuth": "Work authorization",
+    "experience": "Experience",
+    "languages": "Languages",
+    "preferredContact": "Contact",
+    "email": "Email",
+    "phone": "Phone"
+  },
+  "contact": {
+    "title": "Let’s talk",
+    "lead": "A role, a task, or an idea for working together — write. I’ll reply on Telegram, by phone, or through the form below.",
+    "resumeCta": "Download resume (PDF)",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "namePlaceholder": "How should I address you",
+    "emailPlaceholder": "you{'@'}example.com",
+    "messagePlaceholder": "A short note about the task or question",
+    "consent": "I agree to the processing of my personal data.",
+    "privacy": "Privacy policy",
+    "consentError": "Consent to data processing is required",
+    "errName": "Enter your name",
+    "errNameLength": "Name is too long",
+    "errEmail": "Enter your email",
+    "errEmailInvalid": "Enter a valid email",
+    "errMessage": "Enter a message",
+    "errMessageLength": "Message is too long",
+    "sending": "Sending…",
+    "submit": "Send",
+    "successTitle": "Sent",
+    "successText": "I’ll reply soon — Telegram is usually the fastest.",
+    "failTitle": "Couldn’t send",
+    "failText": "Try again in a moment, or message me on Telegram.",
+    "errorTitle": "Sending failed",
+    "errorText": "Message me on Telegram or WhatsApp — that’s more reliable.",
+    "sendingStatus": "Sending…"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "back": "← Back to contact",
+    "p1": "The form on this site collects your name, email, and message only so I can reply to your request.",
+    "p2": "The data is processed on the site server and passed to EmailJS so the message reaches me. I don’t use it for mailings and I don’t share it with third parties outside our conversation.",
+    "p3": "By submitting the form, you agree to this data being processed so I can get back to you.",
+    "p4": "With your consent, Yandex Metrica and/or Google Analytics may be enabled. Analytics does not start without consent. Session recording (Webvisor) is off.",
+    "p5": "Data the site needs to work — for example, the language you chose — may be stored in a cookie or localStorage. You can withdraw analytics consent by clearing this site’s data in your browser.",
+    "p6": "There is no separate request database on the site: the message goes through EmailJS and stays in the mailbox or delivery service. Retention follows EmailJS and my mail provider. To delete a request, write to tural.abdullaev{'@'}mail.ru or Telegram {'@'}Abd2ral — I’ll delete the copies I can reach."
+  },
+  "cookies": {
+    "title": "Cookies",
+    "text": "Essential cookies remember the site language. Analytics (Yandex Metrica / Google Analytics) starts only after you agree.",
+    "privacy": "Details in the policy",
+    "accept": "Accept",
+    "reject": "Essential only"
+  },
+  "footer": {
+    "rights": "© {year} {psevdo}."
+  },
+  "seo": {
+    "homeTitle": "{name} — {role}",
+    "privacyTitle": "Privacy policy — {name}",
+    "privacyDescription": "How personal data, cookies, and analytics are handled on Tural Abdullayev’s site.",
+    "workTitle": "{project} — {name}"
+  }
+}

@@ -11,8 +11,17 @@ import { projects as projectsRu } from '~/data/projects'
 import { skillGroups as skillsRu } from '~/data/skills'
 import type { HrProfile, LanguageSkill, PhoneContact } from '~/data/site'
 import { site as siteRu } from '~/data/site'
+import {
+  brandsEn,
+  certificatesEn,
+  educationEn,
+  experienceEn,
+  projectCopyEn,
+  siteEn,
+  skillsEn,
+} from '~/data/content.en'
 
-export type AppLocale = 'ru' | 'az'
+export type AppLocale = 'ru' | 'az' | 'en'
 
 export type SiteContent = {
   psevdo: string
@@ -412,23 +421,36 @@ const projectCopyAz: Record<string, ProjectCopy> = {
   },
 }
 
+const siteByLocale = {
+  ru: siteRu as SiteContent,
+  az: siteAz,
+  en: siteEn,
+} satisfies Record<AppLocale, SiteContent>
+
 export function getSite(locale: AppLocale): SiteContent {
-  return locale === 'az' ? siteAz : (siteRu as SiteContent)
+  return siteByLocale[locale]
 }
 
 export function getSkills(locale: AppLocale): SkillGroup[] {
-  return locale === 'az' ? skillsAz : skillsRu
+  if (locale === 'az') return skillsAz
+  if (locale === 'en') return skillsEn
+  return skillsRu
 }
 
 export function getExperience(locale: AppLocale): ExperienceItem[] {
-  return locale === 'az' ? experienceAz : experienceRu
+  if (locale === 'az') return experienceAz
+  if (locale === 'en') return experienceEn
+  return experienceRu
 }
 
 export function getBrands(locale: AppLocale): Brand[] {
-  return locale === 'az' ? brandsAz : brandsRu
+  if (locale === 'az') return brandsAz
+  if (locale === 'en') return brandsEn
+  return brandsRu
 }
 
 export function getEducation(locale: AppLocale) {
+  if (locale === 'en') return educationEn
   if (locale === 'az') {
     return educationRu.map((item) => ({
       ...item,
@@ -440,6 +462,7 @@ export function getEducation(locale: AppLocale) {
 }
 
 export function getCertificates(locale: AppLocale) {
+  if (locale === 'en') return certificatesEn
   if (locale === 'az') {
     return certificatesRu.map((item) => ({
       ...item,
@@ -455,9 +478,10 @@ export function getCertificates(locale: AppLocale) {
 }
 
 export function getProjects(locale: AppLocale): Project[] {
-  if (locale !== 'az') return projectsRu
+  const copies = locale === 'az' ? projectCopyAz : locale === 'en' ? projectCopyEn : null
+  if (!copies) return projectsRu
   return projectsRu.map((project) => {
-    const copy = projectCopyAz[project.slug]
+    const copy = copies[project.slug]
     return copy ? { ...project, ...copy } : project
   })
 }

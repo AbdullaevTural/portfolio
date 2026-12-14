@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { ComponentPublicInstance } from 'vue'
 import type { NavItem } from '~/components/nav/NavOverlay.vue'
+import { SITE_LOCALES } from '~/utils/siteConstants'
 
 const NAV_SECTIONS = ['work', 'ai', 'experience', 'skills', 'contact'] as const
 const OBSERVED_SECTIONS = ['hero', 'work', 'ai', 'brands', 'experience', 'skills', 'contact'] as const
@@ -102,14 +103,14 @@ onBeforeUnmount(() => {
 
           <div class="capsule__langs hidden lg:flex" role="group" :aria-label="t('nav.langLabel')">
             <NuxtLink
-              v-for="code in (['ru', 'az'] as const)"
-              :key="code"
-              :to="switchLocalePath(code)"
+              v-for="item in SITE_LOCALES"
+              :key="item.code"
+              :to="switchLocalePath(item.code)"
               class="capsule__lang"
-              :class="{ 'is-current': locale === code }"
-              :aria-current="locale === code ? 'true' : undefined"
+              :class="{ 'is-current': locale === item.code }"
+              :aria-current="locale === item.code ? 'true' : undefined"
             >
-              {{ code === 'ru' ? t('nav.langRu') : t('nav.langAz') }}
+              {{ t(item.labelKey) }}
             </NuxtLink>
           </div>
 
@@ -210,7 +211,7 @@ onBeforeUnmount(() => {
 }
 
 .capsule__name {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.75rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -259,7 +260,7 @@ onBeforeUnmount(() => {
   position: relative;
   padding: 0.5rem 0.95rem;
   border-radius: 999px;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.75rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -287,7 +288,7 @@ onBeforeUnmount(() => {
 .capsule__status {
   align-items: center;
   gap: 0.5rem;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -349,7 +350,7 @@ onBeforeUnmount(() => {
 .capsule__lang {
   padding: 0.3rem 0.5rem;
   border-radius: 999px;
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.18em;
   color: #6e6a63;
@@ -392,7 +393,7 @@ onBeforeUnmount(() => {
 }
 
 .capsule__toggle-label {
-  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;

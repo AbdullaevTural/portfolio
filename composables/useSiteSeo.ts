@@ -1,4 +1,5 @@
 import { getSite } from '~/data/content'
+import { DEFAULT_SITE_URL, normalizeSiteUrl, SITE_LOCALES } from '~/utils/siteConstants'
 
 type SeoInput = {
   title?: string
@@ -14,10 +15,15 @@ export function useSiteSeo(input: SeoInput = {}) {
   const localePath = useLocalePath()
   const switchLocalePath = useSwitchLocalePath()
 
-  const appLocale = computed(() => (locale.value === 'az' ? 'az' : 'ru'))
-  const site = computed(() => getSite(appLocale.value))
+  const appLocale = computed(() => {
+    const match = SITE_LOCALES.find((item) => item.code === locale.value)
+    return match ?? SITE_LOCALES[0]
+  })
+  const site = computed(() => getSite(appLocale.value.code))
 
-  const siteUrl = computed(() => String(config.public.siteUrl || '').replace(/\/$/, ''))
+  const siteUrl = computed(
+    () => normalizeSiteUrl(String(config.public.siteUrl || '')) || DEFAULT_SITE_URL,
+  )
 
   const localizedPath = computed(() => {
     if (input.path) {
@@ -34,8 +40,12 @@ export function useSiteSeo(input: SeoInput = {}) {
   }
 
   const canonical = computed(() => absolute(localizedPath.value))
-  const ruUrl = computed(() => absolute(switchLocalePath('ru') || '/'))
-  const azUrl = computed(() => absolute(switchLocalePath('az') || '/az'))
+  const alternates = computed(() =>
+    SITE_LOCALES.map((item) => ({
+      hreflang: item.code,
+      href: absolute(switchLocalePath(item.code) || (item.code === 'ru' ? '/' : `/${item.code}`)),
+    })),
+  )
   const ogImage = computed(() => absolute('/og-image.jpg'))
 
   const title = computed(
@@ -54,8 +64,9 @@ export function useSiteSeo(input: SeoInput = {}) {
     ogDescription: () => description.value,
     ogType: input.type || 'website',
     ogUrl: () => canonical.value,
-    ogLocale: () => (appLocale.value === 'az' ? 'az_AZ' : 'ru_RU'),
-    ogLocaleAlternate: () => (appLocale.value === 'az' ? ['ru_RU'] : ['az_AZ']),
+    ogLocale: () => appLocale.value.og,
+    ogLocaleAlternate: () =>
+      SITE_LOCALES.filter((item) => item.code !== appLocale.value.code).map((item) => item.og),
     ogSiteName: () => site.value.name,
     ogImage: () => ogImage.value,
     ogImageWidth: 1200,
@@ -76,9 +87,16 @@ export function useSiteSeo(input: SeoInput = {}) {
 
     if (siteUrl.value) {
       links.push(
-        { rel: 'alternate', hreflang: 'ru', href: ruUrl.value },
-        { rel: 'alternate', hreflang: 'az', href: azUrl.value },
-        { rel: 'alternate', hreflang: 'x-default', href: ruUrl.value },
+        ...alternates.value.map((item) => ({
+          rel: 'alternate',
+          hreflang: item.hreflang,
+          href: item.href,
+        })),
+        {
+          rel: 'alternate',
+          hreflang: 'x-default',
+          href: alternates.value.find((item) => item.hreflang === 'ru')?.href || canonical.value,
+        },
       )
     }
 
@@ -122,7 +140,7 @@ export function useSiteSeo(input: SeoInput = {}) {
 
     return {
       htmlAttrs: {
-        lang: appLocale.value === 'az' ? 'az' : 'ru',
+        lang: appLocale.value.code,
       },
       link: links,
       script,
@@ -130,7 +148,7 @@ export function useSiteSeo(input: SeoInput = {}) {
         { name: 'author', content: site.value.name },
         { name: 'geo.region', content: 'RU-SPE' },
         { name: 'geo.placename', content: 'Saint Petersburg' },
-        { name: 'content-language', content: appLocale.value },
+        { name: 'content-language', content: appLocale.value.code },
         ...(config.public.yandexVerification
           ? [{ name: 'yandex-verification', content: String(config.public.yandexVerification) }]
           : []),

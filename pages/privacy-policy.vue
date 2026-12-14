@@ -27,6 +27,7 @@ useSiteSeo({
       <p>{{ t('privacy.p3') }}</p>
       <p>{{ t('privacy.p4') }}</p>
       <p>{{ t('privacy.p5') }}</p>
+      <p>{{ t('privacy.p6') }}</p>
     </div>
   </main>
 </template>
