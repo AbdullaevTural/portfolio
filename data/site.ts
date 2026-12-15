@@ -64,7 +64,7 @@ export const site = {
     salary: '100 000 ₽ на руки',
     citizenship: 'Россия',
     workAuth: ['Азербайджан', 'Россия'],
-    experienceLabel: 'опыт работы — 5 лет',
+    experienceLabel: 'опыт работы — 3 года',
     preferredContact: 'телефон / Telegram',
   } as const satisfies HrProfile,
   targetRoles: [

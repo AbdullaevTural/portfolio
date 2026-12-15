@@ -85,7 +85,7 @@ const siteAz: SiteContent = {
     salary: '100 000 ₽ əldə',
     citizenship: 'Rusiya',
     workAuth: ['Azərbaycan', 'Rusiya'],
-    experienceLabel: 'iş təcrübəsi — 5 il',
+    experienceLabel: 'iş təcrübəsi — 3 il',
     preferredContact: 'telefon / Telegram',
   },
   targetRoles: siteRu.targetRoles,

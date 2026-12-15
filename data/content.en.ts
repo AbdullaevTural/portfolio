@@ -46,7 +46,7 @@ export const siteEn = {
     salary: '100 000 ₽ net',
     citizenship: 'Russia',
     workAuth: ['Azerbaijan', 'Russia'],
-    experienceLabel: '5 years of experience',
+    experienceLabel: '3 years of experience',
     preferredContact: 'phone / Telegram',
   },
   targetRoles: [
