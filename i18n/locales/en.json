@@ -117,13 +117,13 @@
     "p1": "The form on this site collects your name, email, and message only so I can reply to your request.",
     "p2": "The data is processed on the site server and passed to EmailJS so the message reaches me. I don’t use it for mailings and I don’t share it with third parties outside our conversation.",
     "p3": "By submitting the form, you agree to this data being processed so I can get back to you.",
-    "p4": "With your consent, Yandex Metrica and/or Google Analytics may be enabled. Analytics does not start without consent. Session recording (Webvisor) is off.",
-    "p5": "Data the site needs to work — for example, the language you chose — may be stored in a cookie or localStorage. You can withdraw analytics consent by clearing this site’s data in your browser.",
+    "p4": "Yandex Metrica counts visits. Session recording (Webvisor) is off. Google Analytics starts only after you agree.",
+    "p5": "Data the site needs to work — for example, the language you chose — may be stored in a cookie or localStorage. You can withdraw Google Analytics consent by clearing this site’s data in your browser.",
     "p6": "There is no separate request database on the site: the message goes through EmailJS and stays in the mailbox or delivery service. Retention follows EmailJS and my mail provider. To delete a request, write to tural.abdullaev{'@'}mail.ru or Telegram {'@'}Abd2ral — I’ll delete the copies I can reach."
   },
   "cookies": {
     "title": "Cookies",
-    "text": "Essential cookies remember the site language. Analytics (Yandex Metrica / Google Analytics) starts only after you agree.",
+    "text": "Essential cookies remember the site language. Yandex Metrica counts visits without screen recording. Google Analytics starts only after you agree.",
     "privacy": "Details in the policy",
     "accept": "Accept",
     "reject": "Essential only"

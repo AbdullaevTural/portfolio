@@ -117,13 +117,13 @@
     "p1": "Saytdakı forma yalnız sorğunuza cavab vermək üçün ad, email və mesaj mətnini toplayır.",
     "p2": "Məlumatlar sayt serverində emal olunur və EmailJS vasitəsilə mənə çatdırılır. Onları reklam üçün istifadə etmirəm və sizinlə əlaqədən kənar üçüncü şəxslərə vermirəm.",
     "p3": "Formanı göndərməklə əlaqə üçün bu məlumatların emalına razılıq verirsiniz.",
-    "p4": "Razılığınızla Yandex.Metrica və/və ya Google Analytics qoşula bilər. Razılıq olmadan analitika işə düşmür. Sessiya yazılması (Webvisor) söndürülüb.",
-    "p5": "Saytın işi üçün lazım olan məlumatlar — məsələn, dil seçimi — cookie və ya localStorage-də saxlanıla bilər. Analitikaya razılığı brauzerdə sayt məlumatlarını silməklə geri götürə bilərsiniz.",
+    "p4": "Yandex.Metrica ziyarətləri sayır. Sessiya yazılması (Webvisor) söndürülüb. Google Analytics yalnız razılıqdan sonra qoşulur.",
+    "p5": "Saytın işi üçün lazım olan məlumatlar — məsələn, dil seçimi — cookie və ya localStorage-də saxlanıla bilər. Google Analytics razılığını brauzerdə sayt məlumatlarını silməklə geri götürə bilərsiniz.",
     "p6": "Saytda ayrıca müraciət bazası yoxdur: mesaj EmailJS ilə göndərilir və poçt qutusunda/çatdırılma xidmətində saxlanılır. Saxlama müddəti EmailJS və poçt qaydalarına uyğundur. Müraciəti silmək üçün tural.abdullaev{'@'}mail.ru və ya Telegram {'@'}Abd2ral yazın — əlçatan nüsxələri silərəm."
   },
   "cookies": {
     "title": "Cookie",
-    "text": "Zəruri cookie dil seçimini yadda saxlayır. Analitikanı (Yandex.Metrica / Google Analytics) yalnız razılıqdan sonra açıram.",
+    "text": "Zəruri cookie dil seçimini yadda saxlayır. Yandex.Metrica ekran yazmadan ziyarətləri sayır. Google Analytics yalnız razılıqdan sonra açılır.",
     "privacy": "Siyasətdə ətraflı",
     "accept": "Qəbul et",
     "reject": "Yalnız zəruri"
