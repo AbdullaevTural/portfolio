@@ -1,13 +1,13 @@
 # Турал Абдуллаев / Tural Abdullayev — Portfolio
 
-> Frontend developer with commercial experience building and maintaining web projects. Core stack: Vue 3, Nuxt, JavaScript, TypeScript; also Bitrix, WordPress, REST API, SEO, and llms.txt. AI-assisted development (Kiro, ChatGPT, GitHub Copilot). Saint Petersburg · RealWeb / Racurs.
+> Frontend developer with commercial experience building and maintaining web projects. Core stack: Vue 3, Nuxt, JavaScript, TypeScript; also Bitrix, WordPress, REST API, SEO, and llms.txt. AI-assisted development (Kiro, ChatGPT, GitHub Copilot). Saint Petersburg · Digital agency.
 
 Personal portfolio and CV. Locales: Russian (default, `/`), Azerbaijani (`/az`), and English (`/en`). Prefer the matching locale path; do not invent project screenshots — typographic placeholders are not product captures.
 
 ### Positioning
 
 - Roles of interest: AI Developer, AI-assisted Frontend Developer, Frontend Developer / Frontend with AI
-- Commercial experience: RealWeb / Racurs (Vue/Nuxt, Bitrix, WordPress, SEO, automation)
+- Commercial experience: Digital agency (Vue/Nuxt, Bitrix, WordPress, SEO, automation)
 - Own products/launches: Adenura (AI/SaaS), ArnoDrive, OlgaArno
 
 ### Contacts / HR

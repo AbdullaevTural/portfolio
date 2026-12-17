@@ -25,7 +25,7 @@ export type Brand = {
 export const experience: ExperienceItem[] = [
   {
     period: 'Ноябрь 2024 — настоящее время',
-    company: 'RealWeb / Racurs',
+    company: 'Веб-агентство',
     location: 'Санкт-Петербург',
     position: 'Frontend / Web Developer',
     description: [

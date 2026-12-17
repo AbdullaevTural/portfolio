@@ -1,7 +1,7 @@
 # PRODUCT.md
 
 ## Product
-Personal portfolio and resume site for **Турал Абдуллаев**, frontend developer with commercial experience and AI-assisted workflow (RealWeb / Racurs). Building Adenura — AI/SaaS for service business.
+Personal portfolio and resume site for **Турал Абдуллаев**, frontend developer with commercial experience and AI-assisted workflow (Digital agency). Building Adenura — AI/SaaS for service business.
 
 ## Audience
 Hiring managers and leads evaluating AI Developer, AI-assisted Frontend, or Frontend roles; clients needing Vue/Nuxt commercial delivery.

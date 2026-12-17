@@ -10,7 +10,7 @@ export const siteEn = {
   shortName: 'Tural',
   greeting: "Hi, I'm Tural",
   role: 'Frontend / AI Developer',
-  company: 'RealWeb / Racurs',
+  company: 'Digital agency',
   headline: 'I build and maintain commercial websites — Vue, Nuxt, and AI in day-to-day work.',
   summary:
     'I write in Vue 3, Nuxt, and TypeScript. I improve live Bitrix and WordPress projects and look after SEO and production stability. I take a site all the way to launch myself: hosting and servers, DNS, SSL certificates, and the full deployment setup — from the first connection to a working address. Visual work is in the same loop: images and video with neural networks, graphics in Photoshop and Illustrator, layouts in Figma. I use AI for requirements, code, and review — the final check always stays with me.',
@@ -170,7 +170,7 @@ export const skillsEn: SkillGroup[] = [
 export const experienceEn: ExperienceItem[] = [
   {
     period: 'November 2024 — present',
-    company: 'RealWeb / Racurs',
+    company: 'Digital agency',
     location: 'Saint Petersburg',
     position: 'Frontend / Web Developer',
     description: [

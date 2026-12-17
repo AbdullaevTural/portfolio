@@ -57,7 +57,7 @@ const siteAz: SiteContent = {
   shortName: 'Tural',
   greeting: 'Salam, mən Turalam',
   role: 'Frontend / AI Developer',
-  company: 'RealWeb / Racurs',
+  company: 'Rəqəmsal agentlik',
   headline:
     'Kommersiya saytlarını hazırlayır və müşayiət edirəm — Vue, Nuxt və gündəlik işdə AI.',
   summary:
@@ -198,7 +198,7 @@ const skillsAz: SkillGroup[] = [
 const experienceAz: ExperienceItem[] = [
   {
     period: 'Noyabr 2024 — indiyədək',
-    company: 'RealWeb / Racurs',
+    company: 'Rəqəmsal agentlik',
     location: 'Sankt-Peterburq',
     position: 'Frontend / Web Developer',
     description: [
