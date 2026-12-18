@@ -43,7 +43,7 @@ export default defineNuxtConfig({
     emailjsPublicKey: process.env.NUXT_EMAILJS_PUBLIC_KEY || '',
     public: {
       siteUrl,
-      yandexVerification: process.env.NUXT_PUBLIC_YANDEX_VERIFICATION || '',
+      yandexVerification: process.env.NUXT_PUBLIC_YANDEX_VERIFICATION || '8e43f74775843a20',
       googleSiteVerification: process.env.NUXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
       yandexMetrikaId: process.env.NUXT_PUBLIC_YANDEX_METRIKA_ID || '113019185',
       googleAnalyticsId: process.env.NUXT_PUBLIC_GOOGLE_ANALYTICS_ID || '',
