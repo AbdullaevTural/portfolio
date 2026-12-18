@@ -69,8 +69,8 @@ const siteAz: SiteContent = {
   phone: siteRu.phone,
   phoneDisplay: siteRu.phoneDisplay,
   telegram: '@Abd2ral',
-  resumeHref: '/resume.pdf',
-  resumeFilename: 'Abdullaev_Tural_Frontend_CV.pdf',
+  resumeHref: '/Tural_Abdullaev_Frontend_EN.pdf',
+  resumeFilename: 'Tural_Abdullaev_Frontend_EN.pdf',
   socials: siteRu.socials,
   languages: [
     { name: 'Rus dili', level: 'Ana dili' },

@@ -42,8 +42,8 @@ export const site = {
   phone: '+79095910091',
   phoneDisplay: '+7 (909) 591-00-91',
   telegram: '@Abd2ral',
-  resumeHref: '/resume.pdf',
-  resumeFilename: 'Abdullaev_Tural_Frontend_CV.pdf',
+  resumeHref: '/Tural_Abdullaev_Frontend_RU.pdf',
+  resumeFilename: 'Tural_Abdullaev_Frontend_RU.pdf',
   socials: [
     { label: 'Email', href: 'mailto:tural.abdullaev@mail.ru' },
     { label: 'Telegram', href: 'https://t.me/Abd2ral' },
